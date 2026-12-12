@@ -182,8 +182,8 @@ server/           API proxy for AI and job providers
 
 ## Team
 
-`<your name / team name>`
-Built for `<hackathon name>`.
+`<Sai Jishnu D K & Mohith Ranganath K R / SHREE>`
+Built for `<H A C K F I N I T Y>`.
 
 ## License
 
