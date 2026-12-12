@@ -1,0 +1,6 @@
+{
+  "name": "SkillTwin",
+  "description": "AI-powered Career Intelligence, Learning, Internship and Job Discovery Ecosystem for Students, Interns, and Working Professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
