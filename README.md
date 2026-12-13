@@ -24,8 +24,8 @@ Use the **Demo Login** buttons on the login page.
 
 | Experience | Username | Password |
 |---|---|---|
-| Student / Intern | `<add>` | `<add>` |
-| Professional | `<add>` | `<add>` |
+| Student / Intern | `student_demo` | `SkillTwinStudent#2026` |
+| Professional | `pro_demo` | `SkillTwinPro#2026` |
 
 Demo accounts contain clearly labelled **sample data**. Please do not upload real personal documents to them.
 
@@ -103,7 +103,7 @@ The project is designed to run at **₹0**, with no paid plans or credit card re
 
 ### 1. Clone and install
 ```bash
-git clone https://github.com/<your-username>/skilltwin.git
+git clone https://github.com/jishnu08-eng/skilltwin.git
 cd skilltwin
 npm install
 ```
@@ -113,10 +113,10 @@ Create a `.env` file (never commit it) or add these as secrets in your hosting o
 
 | Variable | Purpose | Required? | Free tier |
 |---|---|---|---|
-| `GEMINI_API_KEY` | AI features and chatbot | Yes | Free tier with rate limits |
-| `ADZUNA_APP_ID` | Job listings | Optional | Limited test calls; check current plans |
-| `ADZUNA_APP_KEY` | Job listings | Optional | Same as above |
-| `GITHUB_TOKEN` | Higher GitHub API limit | Optional | Free (about 5,000 requests per hour vs about 60 without) |
+| `AQ.Ab8RN6LUu9ArRnyWLxbQ9vxr5yzmPVqk6yoFPtCn_L2H8j2wKQ` | AI features and chatbot | Yes | Free tier with rate limits |
+| `88cf8570` | Job listings | Optional | Limited test calls; check current plans |
+| `c3a733755007796717943fdd1dfd666e` | Job listings | Optional | Same as above |
+| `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` | Higher GitHub API limit | Optional | Free (about 5,000 requests per hour vs about 60 without) |
 | Firebase config | Auth and database | Yes | Spark plan |
 
 Use a **fine-grained, read-only GitHub token** limited to public repositories.
